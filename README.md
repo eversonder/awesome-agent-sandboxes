@@ -43,6 +43,7 @@ Services that rent you a sandbox by the second or the hour. What each sentence s
 | [Quivvo](https://tryquivvo.com) | Quivvo runs sandboxes in small virtual machines, in Amsterdam and the US. | Firecracker virtual machines |
 | [Railway](https://docs.railway.com/sandboxes) | Railway Sandboxes are isolated Linux machines that sit next to the rest of your Railway projects. | Isolated Linux virtual machines |
 | [Render](https://render.com/docs/sandboxes) | Render Sandboxes run next to the rest of your Render services, in public beta. | Sandboxes |
+| [Sandscale](https://sandscale.dev) | Sandscale gives each coding agent its own Firecracker microVM, with a remote MCP server, a REST API and a TypeScript SDK. | Firecracker virtual machines |
 | [SuperHQ](https://nanite.run) | SuperHQ runs sandboxes that go quiet by themselves when nothing is using them. | Virtual machines on ARM processors |
 | [Superserve](https://superserve.ai) | Superserve runs sandboxes for agents in small virtual machines. | Firecracker virtual machines |
 | [Tensorlake](https://tensorlake.ai) | Tensorlake runs sandboxes in small virtual machines. | Small virtual machines |
