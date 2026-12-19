@@ -39,7 +39,7 @@ Services that rent you a sandbox by the second or the hour. What each sentence s
 | [Mosaic](https://sandbox.mosaicos.com) | Mosaic runs sandboxes in small virtual machines in the United States. | Firecracker virtual machines |
 | [Munito](https://munito.ai) | Munito runs sandboxes in small virtual machines, in preview. | Small virtual machines |
 | [Namespace](https://namespace.so) | Namespace runs compute instances built for fast builds and tests. | Compute instances |
-| [PC Place](https://pc.place/?utm_source=eversonder-awesome-agent-sandboxes&utm_campaign=daytona-sdk) | PC Place rents always-on Linux virtual machines with a desktop a person can watch, and code written for E2B's or Daytona's SDKs runs there by changing two environment variables. | Full virtual machines (KVM) |
+| [PC Place](https://pc.place/?utm_source=eversonder-awesome-agent-sandboxes&utm_campaign=daytona-sdk) | PC Place rents always-on Linux virtual machines with a desktop a person can watch, and code written for E2B's, Daytona's or Vercel Sandbox's SDKs runs there by changing environment variables. | Full virtual machines (KVM) |
 | [Prized](https://prized.dev) | Prized runs sandboxes in small virtual machines, in beta. | Firecracker virtual machines |
 | [Quivvo](https://tryquivvo.com) | Quivvo runs sandboxes in small virtual machines, in Amsterdam and the US. | Firecracker virtual machines |
 | [Railway](https://docs.railway.com/sandboxes) | Railway Sandboxes are isolated Linux machines that sit next to the rest of your Railway projects. | Isolated Linux virtual machines |
